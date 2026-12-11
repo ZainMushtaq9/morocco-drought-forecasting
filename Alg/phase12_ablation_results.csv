@@ -1,0 +1,81 @@
+group,model,horizon_months,seed,sel_r2,provenance
+SPI-only (8),Ridge,1,-1,0.6557868984099537,66-final.ipynb feature-group ablation on the selection set
+SPI-only (8),RandomForest,1,42,0.6510433078452414,66-final.ipynb feature-group ablation on the selection set
+SPI-only (8),RandomForest,1,7,0.6476521926698984,66-final.ipynb feature-group ablation on the selection set
+SPI-only (8),RandomForest,1,123,0.6530654944141824,66-final.ipynb feature-group ablation on the selection set
+SPI-only (8),Ridge,3,-1,0.29584755460896706,66-final.ipynb feature-group ablation on the selection set
+SPI-only (8),RandomForest,3,42,0.2655599835544181,66-final.ipynb feature-group ablation on the selection set
+SPI-only (8),RandomForest,3,7,0.26621625374734836,66-final.ipynb feature-group ablation on the selection set
+SPI-only (8),RandomForest,3,123,0.266794370510426,66-final.ipynb feature-group ablation on the selection set
+SPI-only (8),Ridge,6,-1,0.19791534687163292,66-final.ipynb feature-group ablation on the selection set
+SPI-only (8),RandomForest,6,42,0.20633179636865062,66-final.ipynb feature-group ablation on the selection set
+SPI-only (8),RandomForest,6,7,0.20985160291634497,66-final.ipynb feature-group ablation on the selection set
+SPI-only (8),RandomForest,6,123,0.21024893501869757,66-final.ipynb feature-group ablation on the selection set
+SPI-only (8),Ridge,12,-1,-0.3437294058565801,66-final.ipynb feature-group ablation on the selection set
+SPI-only (8),RandomForest,12,42,-0.39516572946902917,66-final.ipynb feature-group ablation on the selection set
+SPI-only (8),RandomForest,12,7,-0.41532562134133055,66-final.ipynb feature-group ablation on the selection set
+SPI-only (8),RandomForest,12,123,-0.39057130915715765,66-final.ipynb feature-group ablation on the selection set
+SPI+NDVI,Ridge,1,-1,0.6549132125201473,66-final.ipynb feature-group ablation on the selection set
+SPI+NDVI,RandomForest,1,42,0.6631516965453346,66-final.ipynb feature-group ablation on the selection set
+SPI+NDVI,RandomForest,1,7,0.662386346722748,66-final.ipynb feature-group ablation on the selection set
+SPI+NDVI,RandomForest,1,123,0.6656852843197629,66-final.ipynb feature-group ablation on the selection set
+SPI+NDVI,Ridge,3,-1,0.2938338899412396,66-final.ipynb feature-group ablation on the selection set
+SPI+NDVI,RandomForest,3,42,0.32769854127081444,66-final.ipynb feature-group ablation on the selection set
+SPI+NDVI,RandomForest,3,7,0.3283522449322809,66-final.ipynb feature-group ablation on the selection set
+SPI+NDVI,RandomForest,3,123,0.32861046531713267,66-final.ipynb feature-group ablation on the selection set
+SPI+NDVI,Ridge,6,-1,0.1929409761278562,66-final.ipynb feature-group ablation on the selection set
+SPI+NDVI,RandomForest,6,42,0.25352120172364667,66-final.ipynb feature-group ablation on the selection set
+SPI+NDVI,RandomForest,6,7,0.2539286688803952,66-final.ipynb feature-group ablation on the selection set
+SPI+NDVI,RandomForest,6,123,0.24891136726633367,66-final.ipynb feature-group ablation on the selection set
+SPI+NDVI,Ridge,12,-1,-0.314644782861524,66-final.ipynb feature-group ablation on the selection set
+SPI+NDVI,RandomForest,12,42,-0.39067358206767167,66-final.ipynb feature-group ablation on the selection set
+SPI+NDVI,RandomForest,12,7,-0.3839516412631978,66-final.ipynb feature-group ablation on the selection set
+SPI+NDVI,RandomForest,12,123,-0.38035699568806014,66-final.ipynb feature-group ablation on the selection set
+SPI+weather,Ridge,1,-1,0.6214136743362886,66-final.ipynb feature-group ablation on the selection set
+SPI+weather,RandomForest,1,42,0.635398184546506,66-final.ipynb feature-group ablation on the selection set
+SPI+weather,RandomForest,1,7,0.6391178525504553,66-final.ipynb feature-group ablation on the selection set
+SPI+weather,RandomForest,1,123,0.6361259243443045,66-final.ipynb feature-group ablation on the selection set
+SPI+weather,Ridge,3,-1,0.19973874918835854,66-final.ipynb feature-group ablation on the selection set
+SPI+weather,RandomForest,3,42,0.3052766590141983,66-final.ipynb feature-group ablation on the selection set
+SPI+weather,RandomForest,3,7,0.3145832221764533,66-final.ipynb feature-group ablation on the selection set
+SPI+weather,RandomForest,3,123,0.3171923232126821,66-final.ipynb feature-group ablation on the selection set
+SPI+weather,Ridge,6,-1,0.23163166576691585,66-final.ipynb feature-group ablation on the selection set
+SPI+weather,RandomForest,6,42,0.295189143807411,66-final.ipynb feature-group ablation on the selection set
+SPI+weather,RandomForest,6,7,0.2982815471606234,66-final.ipynb feature-group ablation on the selection set
+SPI+weather,RandomForest,6,123,0.2866692840478049,66-final.ipynb feature-group ablation on the selection set
+SPI+weather,Ridge,12,-1,-0.4465054369491097,66-final.ipynb feature-group ablation on the selection set
+SPI+weather,RandomForest,12,42,-0.3519649719105682,66-final.ipynb feature-group ablation on the selection set
+SPI+weather,RandomForest,12,7,-0.35096764508309364,66-final.ipynb feature-group ablation on the selection set
+SPI+weather,RandomForest,12,123,-0.34884099001876745,66-final.ipynb feature-group ablation on the selection set
+SPI+dam,Ridge,1,-1,0.6547651946794635,66-final.ipynb feature-group ablation on the selection set
+SPI+dam,RandomForest,1,42,0.6425565544929083,66-final.ipynb feature-group ablation on the selection set
+SPI+dam,RandomForest,1,7,0.6399120667639666,66-final.ipynb feature-group ablation on the selection set
+SPI+dam,RandomForest,1,123,0.6405046578537321,66-final.ipynb feature-group ablation on the selection set
+SPI+dam,Ridge,3,-1,0.29567888472828985,66-final.ipynb feature-group ablation on the selection set
+SPI+dam,RandomForest,3,42,0.22449152995855937,66-final.ipynb feature-group ablation on the selection set
+SPI+dam,RandomForest,3,7,0.21792001141000417,66-final.ipynb feature-group ablation on the selection set
+SPI+dam,RandomForest,3,123,0.22210158926090529,66-final.ipynb feature-group ablation on the selection set
+SPI+dam,Ridge,6,-1,0.1542099269843984,66-final.ipynb feature-group ablation on the selection set
+SPI+dam,RandomForest,6,42,0.05705683302413289,66-final.ipynb feature-group ablation on the selection set
+SPI+dam,RandomForest,6,7,0.043891543825028356,66-final.ipynb feature-group ablation on the selection set
+SPI+dam,RandomForest,6,123,0.04442301484286171,66-final.ipynb feature-group ablation on the selection set
+SPI+dam,Ridge,12,-1,-0.36126528251874124,66-final.ipynb feature-group ablation on the selection set
+SPI+dam,RandomForest,12,42,-0.9926309762771481,66-final.ipynb feature-group ablation on the selection set
+SPI+dam,RandomForest,12,7,-1.0070046533028907,66-final.ipynb feature-group ablation on the selection set
+SPI+dam,RandomForest,12,123,-1.0362614995624235,66-final.ipynb feature-group ablation on the selection set
+full (30),Ridge,1,-1,0.6047322983954373,66-final.ipynb feature-group ablation on the selection set
+full (30),RandomForest,1,42,0.6499702805276311,66-final.ipynb feature-group ablation on the selection set
+full (30),RandomForest,1,7,0.6474814029693099,66-final.ipynb feature-group ablation on the selection set
+full (30),RandomForest,1,123,0.6507808157395294,66-final.ipynb feature-group ablation on the selection set
+full (30),Ridge,3,-1,0.17927285254729652,66-final.ipynb feature-group ablation on the selection set
+full (30),RandomForest,3,42,0.2674365150831248,66-final.ipynb feature-group ablation on the selection set
+full (30),RandomForest,3,7,0.2558888303732545,66-final.ipynb feature-group ablation on the selection set
+full (30),RandomForest,3,123,0.250343521571996,66-final.ipynb feature-group ablation on the selection set
+full (30),Ridge,6,-1,0.17138663798879072,66-final.ipynb feature-group ablation on the selection set
+full (30),RandomForest,6,42,-0.051011701867243575,66-final.ipynb feature-group ablation on the selection set
+full (30),RandomForest,6,7,-0.04929661599255808,66-final.ipynb feature-group ablation on the selection set
+full (30),RandomForest,6,123,-0.03077086085592362,66-final.ipynb feature-group ablation on the selection set
+full (30),Ridge,12,-1,-0.5054845128354217,66-final.ipynb feature-group ablation on the selection set
+full (30),RandomForest,12,42,-0.6823664279176944,66-final.ipynb feature-group ablation on the selection set
+full (30),RandomForest,12,7,-0.6457047390751824,66-final.ipynb feature-group ablation on the selection set
+full (30),RandomForest,12,123,-0.6815011900722439,66-final.ipynb feature-group ablation on the selection set
