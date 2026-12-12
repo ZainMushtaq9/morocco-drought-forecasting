@@ -65,3 +65,9 @@ The dataset licence is **DbCL-1.0** (metadata, contents) **+ ODbL 1.0** (descrip
 1. Original data and notebooks are under `~/workspace/kaggle-original/66-morocco-drought/` (never modified; pre/post-run md5 of 14 files identical — see `phase12_verification_log.md` §3 and `Verification_Checklist.md` §5).
 2. Open `66-final.ipynb` and run all cells in a clean kernel (`~/workspace/venv_nb/bin/python`: Python 3.12, pandas 3.1.1, numpy 2.5.5, scikit-learn 1.9.1, LightGBM 4.7.0, XGBoost 3.4.1, statsmodels 0.15.0, SHAP 0.54.1; ~26 min on the audit machine — delivered run 1,582.2 s). The notebook reads the original data read-only and writes only into its own run directory.
 3. The paper is generated from `working/66/final/build_paper66.py` (python-docx + WeasyPrint 70.0) from `REPORT-corrected.md` + the executed final notebook; the DOCX/PDF in this folder are the Phase 22 outputs, not re-rendered here.
+
+---
+
+**Author:** Muhammad Zain Mushtaq — AI/ML Engineer & Data Scientist, Multan, Pakistan
+
+**Portfolio:** [zainmushtaq9.github.io](https://zainmushtaq9.github.io/) · **LinkedIn:** [Muhammad Zain Mushtaq](https://www.linkedin.com/in/muhammad-zain-mushtaq-ab54871b2)
